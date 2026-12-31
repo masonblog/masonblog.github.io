@@ -12,6 +12,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：星通、管辖与 RICO 共谋三条线索</span></button></li>
+      <li><button type="button" data-seek="149"><span class="podcast-player__chapter-time">02:29</span><span>孟晚舟被捕与回国，华为公司走上审判席</span></button></li>
+      <li><button type="button" data-seek="260"><span class="podcast-player__chapter-time">04:20</span><span>星通公司、伊朗业务与银行欺诈指控</span></button></li>
+      <li><button type="button" data-seek="378"><span class="podcast-player__chapter-time">06:18</span><span>路透社报道与孟晚舟向汇丰的解释</span></button></li>
+      <li><button type="button" data-seek="498"><span class="podcast-player__chapter-time">08:18</span><span>美国法律为何能够管辖</span></button></li>
+      <li><button type="button" data-seek="619"><span class="podcast-player__chapter-time">10:19</span><span>反域外适用推定：法律能否适用于境外行为</span></button></li>
+      <li><button type="button" data-seek="741"><span class="podcast-player__chapter-time">12:21</span><span>美国指控的具体罪名</span></button></li>
+      <li><button type="button" data-seek="781"><span class="podcast-player__chapter-time">13:01</span><span>T-Mobile 事件：Tappy 机器人与商业秘密指控</span></button></li>
+      <li><button type="button" data-seek="897"><span class="podcast-player__chapter-time">14:57</span><span>Quintel 事件：天线技术与专利申请争议</span></button></li>
+      <li><button type="button" data-seek="982"><span class="podcast-player__chapter-time">16:22</span><span>本案核心指控：RICO 共谋</span></button></li>
+      <li><button type="button" data-seek="1197"><span class="podcast-player__chapter-time">19:57</span><span>第四份替代起诉书与开案陈词：控辩两套叙事</span></button></li>
+      <li><button type="button" data-seek="1253"><span class="podcast-player__chapter-time">20:53</span><span>关键证据与进行中的裁决：孟晚舟《事实陈述》可用</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-20.m4a">播放音频</a></noscript>
 </div>
@@ -267,6 +284,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：二等公民阶层、政治效忠与卡瓦诺的路线图</span></button></li>
+      <li><button type="button" data-seek="141"><span class="podcast-player__chapter-time">02:21</span><span>接续第三期：6 月 30 日最高法院推翻第 14160 号行政令</span></button></li>
+      <li><button type="button" data-seek="198"><span class="podcast-player__chapter-time">03:18</span><span>一纸推翻百年宪法原则的行政令</span></button></li>
+      <li><button type="button" data-seek="316"><span class="podcast-player__chapter-time">05:16</span><span>CASA 案：全国性禁令这把「利器」被折断</span></button></li>
+      <li><button type="button" data-seek="460"><span class="podcast-player__chapter-time">07:40</span><span>集体诉讼：绝地反击</span></button></li>
+      <li><button type="button" data-seek="539"><span class="podcast-player__chapter-time">08:59</span><span>判决前移审与那场历史性的口头辩论</span></button></li>
+      <li><button type="button" data-seek="650"><span class="podcast-player__chapter-time">10:50</span><span>6:3 的胜利，5:4 的隐忧：罗伯茨多数意见的 3 根历史支柱</span></button></li>
+      <li><button type="button" data-seek="883"><span class="podcast-player__chapter-time">14:43</span><span>杰克逊协同意见：反阶级、反从属的重启</span></button></li>
+      <li><button type="button" data-seek="983"><span class="podcast-player__chapter-time">16:23</span><span>卡瓦诺埋下的那颗定时炸弹</span></button></li>
+      <li><button type="button" data-seek="1139"><span class="podcast-player__chapter-time">18:59</span><span>公允地听一听保守派的 3 份异议</span></button></li>
+      <li><button type="button" data-seek="1374"><span class="podcast-player__chapter-time">22:54</span><span>这不是终点，而是中场休息</span></button></li>
+      <li><button type="button" data-seek="1533"><span class="podcast-player__chapter-time">25:33</span><span>两条交错的线索</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-06.m4a">播放音频</a></noscript>
 </div>
@@ -396,6 +430,17 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="234"><span class="podcast-player__chapter-time">03:54</span><span>缅怀刑法泰斗：高铭暄的法治人生</span></button></li>
+      <li><button type="button" data-seek="373"><span class="podcast-player__chapter-time">06:13</span><span>新中国刑法的艰难孕育过程</span></button></li>
+      <li><button type="button" data-seek="620"><span class="podcast-player__chapter-time">10:20</span><span>“四要件”理论的基本内容</span></button></li>
+      <li><button type="button" data-seek="790"><span class="podcast-player__chapter-time">13:10</span><span>“三阶层”理论的严密逻辑</span></button></li>
+      <li><button type="button" data-seek="958"><span class="podcast-player__chapter-time">15:58</span><span>“四要件”与“三阶层”的核心区别</span></button></li>
+      <li><button type="button" data-seek="1408"><span class="podcast-player__chapter-time">23:28</span><span>传承与未来：中国刑法学的下一站</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-05.m4a">播放音频</a></noscript>
 </div>

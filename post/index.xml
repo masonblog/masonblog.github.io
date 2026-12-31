@@ -12,6 +12,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>许艺馨事件引出高桥茉莉事件</span></button></li>
+      <li><button type="button" data-seek="66"><span class="podcast-player__chapter-time">01:06</span><span>许艺馨事件：从隐性职场霸凌说起</span></button></li>
+      <li><button type="button" data-seek="204"><span class="podcast-player__chapter-time">03:24</span><span>高桥茉莉之死：电通的加班与霸凌</span></button></li>
+      <li><button type="button" data-seek="467"><span class="podcast-player__chapter-time">07:47</span><span>「这不是第一次」：1991 年电通新人自杀案</span></button></li>
+      <li><button type="button" data-seek="515"><span class="podcast-player__chapter-time">08:35</span><span>司法破冰：大岛一郎案与雇主安全保障义务</span></button></li>
+      <li><button type="button" data-seek="682"><span class="podcast-player__chapter-time">11:22</span><span>北本共济医院案：安全保障义务延伸至职场霸凌</span></button></li>
+      <li><button type="button" data-seek="783"><span class="podcast-player__chapter-time">13:03</span><span>立法转向：加班上限与「反职权骚扰」制度</span></button></li>
+      <li><button type="button" data-seek="951"><span class="podcast-player__chapter-time">15:51</span><span>职权骚扰的六大典型类型</span></button></li>
+      <li><button type="button" data-seek="1104"><span class="podcast-player__chapter-time">18:24</span><span>工伤认定打通与制度的现实边界</span></button></li>
+      <li><button type="button" data-seek="1235"><span class="podcast-player__chapter-time">20:35</span><span>回到中国：《民法典》人格权路径的举证困境</span></button></li>
+      <li><button type="button" data-seek="1470"><span class="podcast-player__chapter-time">24:30</span><span>《劳动法》与《劳动合同法》的「曲线救国」</span></button></li>
+      <li><button type="button" data-seek="1668"><span class="podcast-player__chapter-time">27:48</span><span>结语：守住职场弱者的体面与尊严</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-31.m4a">播放音频</a></noscript>
 </div>
@@ -196,6 +213,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>上海新规与十年前的网约车第一案</span></button></li>
+      <li><button type="button" data-seek="53"><span class="podcast-player__chapter-time">00:53</span><span>上海新规首日：双向追责与「打车难」争议</span></button></li>
+      <li><button type="button" data-seek="256"><span class="podcast-player__chapter-time">04:16</span><span>2015 年济南西站：「网约车第一案」的由来</span></button></li>
+      <li><button type="button" data-seek="416"><span class="podcast-player__chapter-time">06:56</span><span>旧法套新业态：为何当年只能罚司机</span></button></li>
+      <li><button type="button" data-seek="581"><span class="podcast-player__chapter-time">09:41</span><span>庭审交锋与一审判决：违法认定与「比例原则」</span></button></li>
+      <li><button type="button" data-seek="727"><span class="podcast-player__chapter-time">12:07</span><span>第二个争议焦点：2 万元罚款与比例原则</span></button></li>
+      <li><button type="button" data-seek="947"><span class="podcast-player__chapter-time">15:47</span><span>判决回响：司法新标杆与个案审查的边界</span></button></li>
+      <li><button type="button" data-seek="1102"><span class="podcast-player__chapter-time">18:22</span><span>十年三变：从「只罚司机」到「重罚平台」</span></button></li>
+      <li><button type="button" data-seek="1305"><span class="podcast-player__chapter-time">21:45</span><span>上海 2026 年新规：大幅提高平台处罚</span></button></li>
+      <li><button type="button" data-seek="1381"><span class="podcast-player__chapter-time">23:01</span><span>放开「人」与管住「车」：准入调控之争</span></button></li>
+      <li><button type="button" data-seek="1586"><span class="podcast-player__chapter-time">26:26</span><span>车证总量控制与牌照垄断之忧</span></button></li>
+      <li><button type="button" data-seek="1744"><span class="podcast-player__chapter-time">29:04</span><span>结语：规则与市场的持续博弈</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-30.m4a">播放音频</a></noscript>
 </div>
@@ -371,6 +405,22 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>马喰町无差别杀人案引出江歌案</span></button></li>
+      <li><button type="button" data-seek="50"><span class="podcast-player__chapter-time">00:50</span><span>2016 年东京大内公寓命案</span></button></li>
+      <li><button type="button" data-seek="299"><span class="podcast-player__chapter-time">04:59</span><span>「永山基准」与日本杀人罪量刑尺度</span></button></li>
+      <li><button type="button" data-seek="469"><span class="podcast-player__chapter-time">07:49</span><span>无期徒刑为何同样难以判处</span></button></li>
+      <li><button type="button" data-seek="675"><span class="podcast-player__chapter-time">11:15</span><span>450 万份请愿签名与日本司法独立</span></button></li>
+      <li><button type="button" data-seek="885"><span class="podcast-player__chapter-time">14:45</span><span>陈世峰被顶格判处 20 年有期徒刑</span></button></li>
+      <li><button type="button" data-seek="1040"><span class="podcast-player__chapter-time">17:20</span><span>从刑法无罪到青岛跨国民事诉讼</span></button></li>
+      <li><button type="button" data-seek="1333"><span class="podcast-player__chapter-time">22:13</span><span>三大争议焦点与民法学界讨论</span></button></li>
+      <li><button type="button" data-seek="1510"><span class="podcast-player__chapter-time">25:10</span><span>赔偿金额如何确定：69.6 万元的构成</span></button></li>
+      <li><button type="button" data-seek="1679"><span class="podcast-player__chapter-time">27:59</span><span>尾声：执行、捐赠与十年后的舆论后续</span></button></li>
+      <li><button type="button" data-seek="1849"><span class="podcast-player__chapter-time">30:49</span><span>现代司法的罪责边界：刑法克制与民法接力</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-29.m4a">播放音频</a></noscript>
 </div>
@@ -533,6 +583,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>梁杰财遇害案：少年司法与仇恨犯罪争议</span></button></li>
+      <li><button type="button" data-seek="46"><span class="podcast-player__chapter-time">00:46</span><span>感恩节前夜的遇袭与 13 岁红线</span></button></li>
+      <li><button type="button" data-seek="215"><span class="podcast-player__chapter-time">03:35</span><span>纽约州刑事责任年龄的三档划分</span></button></li>
+      <li><button type="button" data-seek="317"><span class="podcast-player__chapter-time">05:17</span><span>12 岁嫌疑人为何只能交家事法庭</span></button></li>
+      <li><button type="button" data-seek="501"><span class="podcast-player__chapter-time">08:21</span><span>从「国家即父母」到家事法庭的宪法框架</span></button></li>
+      <li><button type="button" data-seek="647"><span class="podcast-player__chapter-time">10:47</span><span>高尔特、温希普与麦克基弗案确立正当程序</span></button></li>
+      <li><button type="button" data-seek="759"><span class="podcast-player__chapter-time">12:39</span><span>1978 年「博斯克特法」与成人化浪潮</span></button></li>
+      <li><button type="button" data-seek="851"><span class="podcast-player__chapter-time">14:11</span><span>州长凯里两周内推动通过「博斯克特法」</span></button></li>
+      <li><button type="button" data-seek="978"><span class="podcast-player__chapter-time">16:18</span><span>21 世纪的钟摆回摆</span></button></li>
+      <li><button type="button" data-seek="1122"><span class="podcast-player__chapter-time">18:42</span><span>梁杰财案中的「仇恨犯罪」问题</span></button></li>
+      <li><button type="button" data-seek="1228"><span class="podcast-player__chapter-time">20:28</span><span>检方为何未提起仇恨犯罪指控</span></button></li>
+      <li><button type="button" data-seek="1382"><span class="podcast-player__chapter-time">23:02</span><span>尾声：悼念、家属赴美与 13 岁红线的再讨论</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-28.m4a">播放音频</a></noscript>
 </div>
@@ -684,6 +751,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>彭宇案二十周年：老人跌倒，扶不扶？</span></button></li>
+      <li><button type="button" data-seek="42"><span class="podcast-player__chapter-time">00:42</span><span>水西门站台与丢失的笔录</span></button></li>
+      <li><button type="button" data-seek="186"><span class="podcast-player__chapter-time">03:06</span><span>原始笔录丢失，翻拍照片成关键证据</span></button></li>
+      <li><button type="button" data-seek="295"><span class="podcast-player__chapter-time">04:55</span><span>判决书里的「常理」推论</span></button></li>
+      <li><button type="button" data-seek="538"><span class="podcast-player__chapter-time">08:58</span><span>「公平责任」分担：双方无过错，彭宇仍需赔偿</span></button></li>
+      <li><button type="button" data-seek="791"><span class="podcast-player__chapter-time">13:11</span><span>二审和解与舆论发酵</span></button></li>
+      <li><button type="button" data-seek="1025"><span class="podcast-player__chapter-time">17:05</span><span>从深圳试点到《民法典》修法</span></button></li>
+      <li><button type="button" data-seek="1099"><span class="podcast-player__chapter-time">18:19</span><span>全国「好人条款」：《民法总则》第184条确立救助免责</span></button></li>
+      <li><button type="button" data-seek="1231"><span class="podcast-player__chapter-time">20:31</span><span>《民法典》收紧公平责任：第1186条改为法定分担</span></button></li>
+      <li><button type="button" data-seek="1300"><span class="podcast-player__chapter-time">21:40</span><span>司法执法配套与二十年后的检验</span></button></li>
+      <li><button type="button" data-seek="1499"><span class="podcast-player__chapter-time">24:59</span><span>二十年后的湖南纠纷：纸面免责与基层调解的落差</span></button></li>
+      <li><button type="button" data-seek="1664"><span class="podcast-player__chapter-time">27:44</span><span>回到案件当事人：没有赢家的风暴</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-27.m4a">播放音频</a></noscript>
 </div>
@@ -856,6 +940,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>公海吃人案：紧急避险的边界在哪里</span></button></li>
+      <li><button type="button" data-seek="20"><span class="podcast-player__chapter-time">00:20</span><span>救生艇上的决定：「木犀草号」沉没与帕克之死</span></button></li>
+      <li><button type="button" data-seek="234"><span class="podcast-player__chapter-time">03:54</span><span>法尔茅斯的争论：同情、募捐与「海员惯例」</span></button></li>
+      <li><button type="button" data-seek="318"><span class="podcast-player__chapter-time">05:18</span><span>《旁观者》杂志社论：先公开审判，再谈减刑</span></button></li>
+      <li><button type="button" data-seek="497"><span class="podcast-player__chapter-time">08:17</span><span>从预审到特别裁决：为何把有罪与否交给法院</span></button></li>
+      <li><button type="button" data-seek="660"><span class="podcast-player__chapter-time">11:00</span><span>紧急避险能否为杀人辩护：伦敦庭审的三个问题</span></button></li>
+      <li><button type="button" data-seek="806"><span class="podcast-player__chapter-time">13:26</span><span>谁该被牺牲：最弱者为何最容易被选中</span></button></li>
+      <li><button type="button" data-seek="903"><span class="podcast-player__chapter-time">15:03</span><span>判决：谋杀罪成立，判处死刑</span></button></li>
+      <li><button type="button" data-seek="998"><span class="podcast-player__chapter-time">16:38</span><span>王室为何减刑：从死刑到六个月监禁</span></button></li>
+      <li><button type="button" data-seek="1175"><span class="podcast-player__chapter-time">19:35</span><span>从《洞穴奇案》到后来的判例：富勒的虚构法庭</span></button></li>
+      <li><button type="button" data-seek="1298"><span class="podcast-player__chapter-time">21:38</span><span>2000 年联体双胞胎分离手术案</span></button></li>
+      <li><button type="button" data-seek="1388"><span class="podcast-player__chapter-time">23:08</span><span>帕克的纪念碑：「不要把这罪归在他们身上」</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-26.m4a">播放音频</a></noscript>
 </div>
@@ -1046,6 +1147,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>孙中山诞辰：为何重谈《临时约法》</span></button></li>
+      <li><button type="button" data-seek="57"><span class="podcast-player__chapter-time">00:57</span><span>南北议和与《临时约法》</span></button></li>
+      <li><button type="button" data-seek="228"><span class="podcast-player__chapter-time">03:48</span><span>《临时约法》条文：人民主权与内阁副署权</span></button></li>
+      <li><button type="button" data-seek="345"><span class="podcast-player__chapter-time">05:45</span><span>王芝祥督直案与两届内阁倒台</span></button></li>
+      <li><button type="button" data-seek="511"><span class="podcast-player__chapter-time">08:31</span><span>陆征祥组阁被否：第二任内阁倒台</span></button></li>
+      <li><button type="button" data-seek="575"><span class="podcast-player__chapter-time">09:35</span><span>国会选举与宋教仁遇刺</span></button></li>
+      <li><button type="button" data-seek="666"><span class="podcast-player__chapter-time">11:06</span><span>宋教仁遇刺：责任内阁之路中断</span></button></li>
+      <li><button type="button" data-seek="843"><span class="podcast-player__chapter-time">14:03</span><span>善后大借款与二次革命</span></button></li>
+      <li><button type="button" data-seek="980"><span class="podcast-player__chapter-time">16:20</span><span>《天坛宪草》与《袁记约法》</span></button></li>
+      <li><button type="button" data-seek="1118"><span class="podcast-player__chapter-time">18:38</span><span>《袁记约法》：大总统总揽统治权</span></button></li>
+      <li><button type="button" data-seek="1195"><span class="podcast-player__chapter-time">19:55</span><span>从护法到训政</span></button></li>
+      <li><button type="button" data-seek="1339"><span class="podcast-player__chapter-time">22:19</span><span>结语：枪杆子不应成为长久法则</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-25.m4a">播放音频</a></noscript>
 </div>
@@ -1182,6 +1300,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>中期选举开票之际，讲布什诉戈尔案</span></button></li>
+      <li><button type="button" data-seek="62"><span class="podcast-player__chapter-time">01:02</span><span>佛州 25 张选举人票决定胜负，布什只领先 1784 票</span></button></li>
+      <li><button type="button" data-seek="165"><span class="podcast-player__chapter-time">02:45</span><span>从四县重计到全州复核</span></button></li>
+      <li><button type="button" data-seek="319"><span class="podcast-player__chapter-time">05:19</span><span>布什抗辩，州法院两级判决立场相反</span></button></li>
+      <li><button type="button" data-seek="447"><span class="podcast-player__chapter-time">07:27</span><span>统一判票标准与平等保护</span></button></li>
+      <li><button type="button" data-seek="586"><span class="podcast-player__chapter-time">09:46</span><span>布什请求联邦最高法院暂停重计</span></button></li>
+      <li><button type="button" data-seek="663"><span class="podcast-player__chapter-time">11:03</span><span>最高法院暂停重计并迅速宣判</span></button></li>
+      <li><button type="button" data-seek="808"><span class="podcast-player__chapter-time">13:28</span><span>为什么不让佛州继续计票</span></button></li>
+      <li><button type="button" data-seek="984"><span class="podcast-player__chapter-time">16:24</span><span>四位大法官反对：安全港不是强制截止日</span></button></li>
+      <li><button type="button" data-seek="1083"><span class="podcast-player__chapter-time">18:03</span><span>州法院与州议会的权限</span></button></li>
+      <li><button type="button" data-seek="1204"><span class="podcast-player__chapter-time">20:04</span><span>戈尔接受判决，选举走向终点</span></button></li>
+      <li><button type="button" data-seek="1322"><span class="podcast-player__chapter-time">22:02</span><span>结语：法治与民主同样重要</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-24.m4a">播放音频</a></noscript>
 </div>
@@ -1340,6 +1475,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场：领事裁判权背景与法院顶住政府压力</span></button></li>
+      <li><button type="button" data-seek="146"><span class="podcast-player__chapter-time">02:26</span><span>大津街头刺杀：俄国皇太子尼古拉遇袭</span></button></li>
+      <li><button type="button" data-seek="284"><span class="podcast-player__chapter-time">04:44</span><span>皇太子的日本之行</span></button></li>
+      <li><button type="button" data-seek="396"><span class="podcast-player__chapter-time">06:36</span><span>津田三藏其人与刺杀动机之谜</span></button></li>
+      <li><button type="button" data-seek="510"><span class="podcast-player__chapter-time">08:30</span><span>刺杀引发的外交危机</span></button></li>
+      <li><button type="button" data-seek="651"><span class="podcast-player__chapter-time">10:51</span><span>为什么不能判死刑</span></button></li>
+      <li><button type="button" data-seek="725"><span class="podcast-player__chapter-time">12:05</span><span>大逆罪能否适用于外国皇太子</span></button></li>
+      <li><button type="button" data-seek="895"><span class="podcast-player__chapter-time">14:55</span><span>大审院如何抵抗政治压力</span></button></li>
+      <li><button type="button" data-seek="1054"><span class="podcast-player__chapter-time">17:34</span><span>明治宪法下的司法独立与戒严令威胁</span></button></li>
+      <li><button type="button" data-seek="1158"><span class="podcast-player__chapter-time">19:18</span><span>判决：谋杀未遂，判处无期徒刑</span></button></li>
+      <li><button type="button" data-seek="1182"><span class="podcast-player__chapter-time">19:42</span><span>判决传出后的各界评价</span></button></li>
+      <li><button type="button" data-seek="1357"><span class="podcast-player__chapter-time">22:37</span><span>判决之后：司法独立与它的限度</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-23.m4a">播放音频</a></noscript>
 </div>
@@ -1598,6 +1750,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：记者证是特权，还是受宪法保护的利益</span></button></li>
+      <li><button type="button" data-seek="148"><span class="podcast-player__chapter-time">02:28</span><span>三家媒体记者证被停用，起诉白宫</span></button></li>
+      <li><button type="button" data-seek="307"><span class="podcast-player__chapter-time">05:07</span><span>白宫记者证与轮值记者团</span></button></li>
+      <li><button type="button" data-seek="440"><span class="podcast-player__chapter-time">07:20</span><span>谢里尔案：拒发记者证的标准与程序</span></button></li>
+      <li><button type="button" data-seek="611"><span class="podcast-player__chapter-time">10:11</span><span>阿科斯塔与卡雷姆：从拒发到撤证、停证</span></button></li>
+      <li><button type="button" data-seek="721"><span class="podcast-player__chapter-time">12:01</span><span>阿特巴案：中立、合理的资格条件</span></button></li>
+      <li><button type="button" data-seek="858"><span class="podcast-player__chapter-time">14:18</span><span>美联社案：高度受限场所的采访准入</span></button></li>
+      <li><button type="button" data-seek="1046"><span class="podcast-player__chapter-time">17:26</span><span>四个判例小结：发证、停证与特定场所准入</span></button></li>
+      <li><button type="button" data-seek="1091"><span class="podcast-player__chapter-time">18:11</span><span>回到三家媒体的宪法主张</span></button></li>
+      <li><button type="button" data-seek="1229"><span class="podcast-player__chapter-time">20:29</span><span>初步禁令与后续争议</span></button></li>
+      <li><button type="button" data-seek="1311"><span class="podcast-player__chapter-time">21:51</span><span>临时禁令执行受阻：记者仍被拦在门外</span></button></li>
+      <li><button type="button" data-seek="1416"><span class="podcast-player__chapter-time">23:36</span><span>结语：特朗普败诉的可能性与司法介入</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-22.m4a">播放音频</a></noscript>
 </div>
@@ -1849,6 +2018,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：有批复为何仍被强拆、法院为何不立案</span></button></li>
+      <li><button type="button" data-seek="152"><span class="podcast-player__chapter-time">02:32</span><span>电影院里的法庭：农民起诉县政府，县长出庭应诉</span></button></li>
+      <li><button type="button" data-seek="236"><span class="podcast-player__chapter-time">03:56</span><span>有批复，为什么还是违建？</span></button></li>
+      <li><button type="button" data-seek="533"><span class="podcast-player__chapter-time">08:53</span><span>县政府决定强行拆除，定向爆破拆掉部分建筑</span></button></li>
+      <li><button type="button" data-seek="584"><span class="podcast-player__chapter-time">09:44</span><span>起诉政府的门怎样打开？</span></button></li>
+      <li><button type="button" data-seek="660"><span class="podcast-player__chapter-time">11:00</span><span>没有《行政诉讼法》，民告官的入口在哪里</span></button></li>
+      <li><button type="button" data-seek="865"><span class="podcast-player__chapter-time">14:25</span><span>律师楼献致信省高院，温州中院被指定受理</span></button></li>
+      <li><button type="button" data-seek="939"><span class="podcast-player__chapter-time">15:39</span><span>包家为什么败诉？</span></button></li>
+      <li><button type="button" data-seek="1025"><span class="podcast-player__chapter-time">17:05</span><span>一审判决：批复无效、强拆合法，驳回诉讼请求</span></button></li>
+      <li><button type="button" data-seek="1225"><span class="podcast-player__chapter-time">20:25</span><span>从司法实践到统一立法</span></button></li>
+      <li><button type="button" data-seek="1331"><span class="podcast-player__chapter-time">22:11</span><span>1989 年《行政诉讼法》通过：起诉权、合法性审查与被告举证</span></button></li>
+      <li><button type="button" data-seek="1517"><span class="podcast-player__chapter-time">25:17</span><span>判决之后的包家</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-21.m4a">播放音频</a></noscript>
 </div>
@@ -2006,6 +2192,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：星通、管辖与 RICO 共谋三条线索</span></button></li>
+      <li><button type="button" data-seek="149"><span class="podcast-player__chapter-time">02:29</span><span>孟晚舟被捕与回国，华为公司走上审判席</span></button></li>
+      <li><button type="button" data-seek="260"><span class="podcast-player__chapter-time">04:20</span><span>星通公司、伊朗业务与银行欺诈指控</span></button></li>
+      <li><button type="button" data-seek="378"><span class="podcast-player__chapter-time">06:18</span><span>路透社报道与孟晚舟向汇丰的解释</span></button></li>
+      <li><button type="button" data-seek="498"><span class="podcast-player__chapter-time">08:18</span><span>美国法律为何能够管辖</span></button></li>
+      <li><button type="button" data-seek="619"><span class="podcast-player__chapter-time">10:19</span><span>反域外适用推定：法律能否适用于境外行为</span></button></li>
+      <li><button type="button" data-seek="741"><span class="podcast-player__chapter-time">12:21</span><span>美国指控的具体罪名</span></button></li>
+      <li><button type="button" data-seek="781"><span class="podcast-player__chapter-time">13:01</span><span>T-Mobile 事件：Tappy 机器人与商业秘密指控</span></button></li>
+      <li><button type="button" data-seek="897"><span class="podcast-player__chapter-time">14:57</span><span>Quintel 事件：天线技术与专利申请争议</span></button></li>
+      <li><button type="button" data-seek="982"><span class="podcast-player__chapter-time">16:22</span><span>本案核心指控：RICO 共谋</span></button></li>
+      <li><button type="button" data-seek="1197"><span class="podcast-player__chapter-time">19:57</span><span>第四份替代起诉书与开案陈词：控辩两套叙事</span></button></li>
+      <li><button type="button" data-seek="1253"><span class="podcast-player__chapter-time">20:53</span><span>关键证据与进行中的裁决：孟晚舟《事实陈述》可用</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-20.m4a">播放音频</a></noscript>
 </div>
@@ -2206,6 +2409,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：「严打」从重从快、真凶再现与疑罪从无</span></button></li>
+      <li><button type="button" data-seek="146"><span class="podcast-player__chapter-time">02:26</span><span>1996年4月9日晚：报案的呼格吉勒图反成凶手，62天后被执行死刑</span></button></li>
+      <li><button type="button" data-seek="246"><span class="podcast-player__chapter-time">04:06</span><span>口供与血型报告的疑点</span></button></li>
+      <li><button type="button" data-seek="360"><span class="podcast-player__chapter-time">06:00</span><span>「严打」背景下的从重从快：1979年刑诉法已规定不轻信口供</span></button></li>
+      <li><button type="button" data-seek="593"><span class="podcast-player__chapter-time">09:53</span><span>第二次「严打」与一审、二审、死刑核准：24天走完</span></button></li>
+      <li><button type="button" data-seek="757"><span class="podcast-player__chapter-time">12:37</span><span>转机之后的漫长申诉：赵志红落网，主动供述公厕命案</span></button></li>
+      <li><button type="button" data-seek="941"><span class="podcast-player__chapter-time">15:41</span><span>父母申诉、复查组建议再审，却又等了八年多</span></button></li>
+      <li><button type="button" data-seek="1092"><span class="podcast-player__chapter-time">18:12</span><span>回到原审证据：再审改判无罪与国家赔偿</span></button></li>
+      <li><button type="button" data-seek="1328"><span class="podcast-player__chapter-time">22:08</span><span>追责行动与另案结果：27人被追责，冯志明另案获刑</span></button></li>
+      <li><button type="button" data-seek="1425"><span class="podcast-player__chapter-time">23:45</span><span>赵志红案：最高法死刑复核未确认公厕命案</span></button></li>
+      <li><button type="button" data-seek="1520"><span class="podcast-player__chapter-time">25:20</span><span>疑罪从无：改判无罪不依赖真凶再现</span></button></li>
+      <li><button type="button" data-seek="1585"><span class="podcast-player__chapter-time">26:25</span><span>迟到的正义：死刑核准收归最高法，非法证据排除入法</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-19.m4a">播放音频</a></noscript>
 </div>
@@ -2425,6 +2645,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：居留权是既有权利、要不要提请人大释法、167万人</span></button></li>
+      <li><button type="button" data-seek="141"><span class="podcast-player__chapter-time">02:21</span><span>1997年7月1日：吴嘉玲、吴丹丹姐妹抵港，申报居留权被拒</span></button></li>
+      <li><button type="button" data-seek="248"><span class="podcast-player__chapter-time">04:08</span><span>居留权与入境批准：第24条第三类子女与第22条单程证之争</span></button></li>
+      <li><button type="button" data-seek="519"><span class="podcast-player__chapter-time">08:39</span><span>吴嘉玲案：终审法院判单程证不能作为行使居留权的前提</span></button></li>
+      <li><button type="button" data-seek="747"><span class="podcast-player__chapter-time">12:27</span><span>陈锦雅案：父母在孩子出生后取得资格，出生时点限制无效</span></button></li>
+      <li><button type="button" data-seek="807"><span class="podcast-player__chapter-time">13:27</span><span>审查权限之争与澄清判词：法院能否审查全国人大及其常委会</span></button></li>
+      <li><button type="button" data-seek="986"><span class="podcast-player__chapter-time">16:26</span><span>一百六十七万人：判决口径下潜在合资格第三类居民人数</span></button></li>
+      <li><button type="button" data-seek="1049"><span class="podcast-player__chapter-time">17:29</span><span>政府的四个方案：为何选择请全国人大常委会解释基本法</span></button></li>
+      <li><button type="button" data-seek="1189"><span class="podcast-player__chapter-time">19:49</span><span>第一次人大释法：批准手续、出生时点与当事人权利保留</span></button></li>
+      <li><button type="button" data-seek="1326"><span class="podcast-player__chapter-time">22:06</span><span>刘港榕案：人大释法的约束力与自1997年7月1日起的效力</span></button></li>
+      <li><button type="button" data-seek="1465"><span class="podcast-player__chapter-time">24:25</span><span>终审权与最终解释权如何共存：2011年刚果案提请释法</span></button></li>
+      <li><button type="button" data-seek="1626"><span class="podcast-player__chapter-time">27:06</span><span>关口两边的家庭：出生与诉讼时点不同，团聚道路不同</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-18.m4a">播放音频</a></noscript>
 </div>
@@ -2712,6 +2949,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：葛柏外逃、警队请愿与局部特赦</span></button></li>
+      <li><button type="button" data-seek="147"><span class="podcast-player__chapter-time">02:27</span><span>1977年10月28日警廉冲突：两千多名警员请愿，一百多人冲击廉政公署</span></button></li>
+      <li><button type="button" data-seek="232"><span class="podcast-player__chapter-time">03:52</span><span>「茶钱」与警队内部反贪的困局：警队既是运动员又是裁判员</span></button></li>
+      <li><button type="button" data-seek="386"><span class="podcast-player__chapter-time">06:26</span><span>葛柏调查与《防止贿赂条例》第十条：437万港元不明存款与举证责任转移</span></button></li>
+      <li><button type="button" data-seek="597"><span class="podcast-player__chapter-time">09:57</span><span>葛柏外逃与制度信任崩塌：经新加坡逃往英国，「反贪污，捉葛柏」</span></button></li>
+      <li><button type="button" data-seek="669"><span class="podcast-player__chapter-time">11:09</span><span>廉政公署成立与葛柏归案：独立调查权、无起诉权与韩德口供引渡</span></button></li>
+      <li><button type="button" data-seek="863"><span class="podcast-player__chapter-time">14:23</span><span>油麻地果栏案与集团式贪污：贩毒集团的「派片」保护网络</span></button></li>
+      <li><button type="button" data-seek="965"><span class="podcast-player__chapter-time">16:05</span><span>污点证人与大规模拘捕：400多页口供、87名警务人员被拘</span></button></li>
+      <li><button type="button" data-seek="1069"><span class="podcast-player__chapter-time">17:49</span><span>警廉冲突与局部特赦：11000多名警员联名要求停止调查</span></button></li>
+      <li><button type="button" data-seek="1146"><span class="podcast-player__chapter-time">19:06</span><span>局部特赦的法律性质：行政指示收窄旧案范围，例外仍可调查</span></button></li>
+      <li><button type="button" data-seek="1248"><span class="podcast-player__chapter-time">20:48</span><span>特赦之后的追责与监督：18人定罪、162人移交纪律处分</span></button></li>
+      <li><button type="button" data-seek="1349"><span class="podcast-player__chapter-time">22:29</span><span>从清理旧账到制度建设：三管齐下、投诉结构与民意调查</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-17.m4a">播放音频</a></noscript>
 </div>
@@ -2975,6 +3229,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：殖民责任、养老金恶性循环与东京法院的克制</span></button></li>
+      <li><button type="button" data-seek="142"><span class="podcast-player__chapter-time">02:22</span><span>2007年1月31日：东京判决次日，归国遗孤在厚生劳动省门前抗议</span></button></li>
+      <li><button type="button" data-seek="272"><span class="podcast-player__chapter-time">04:32</span><span>三个名字与一条漫长的寻亲路：池田澄江成为徐明</span></button></li>
+      <li><button type="button" data-seek="427"><span class="podcast-player__chapter-time">07:07</span><span>寻亲误认与今村明子：五十多岁才确认池田澄江之名</span></button></li>
+      <li><button type="button" data-seek="567"><span class="podcast-player__chapter-time">09:27</span><span>战争遗孤的殖民背景：满洲开拓团与1945年离散</span></button></li>
+      <li><button type="button" data-seek="797"><span class="podcast-player__chapter-time">13:17</span><span>迟到的归国与政策门槛：亲属申请、担保与二次伤害</span></button></li>
+      <li><button type="button" data-seek="964"><span class="podcast-player__chapter-time">16:04</span><span>归国之后的贫困与支援缺口：初田三雄与养老金恶性循环</span></button></li>
+      <li><button type="button" data-seek="1131"><span class="podcast-player__chapter-time">18:51</span><span>从共同诉讼走进国家赔偿法：2233名归国者起诉与三项主张</span></button></li>
+      <li><button type="button" data-seek="1268"><span class="podcast-player__chapter-time">21:08</span><span>神户：有限承认国家责任，61人部分胜诉与「条理」</span></button></li>
+      <li><button type="button" data-seek="1521"><span class="podcast-player__chapter-time">25:21</span><span>东京：司法克制下的全面败诉，行政裁量与政治程序</span></button></li>
+      <li><button type="button" data-seek="1668"><span class="podcast-player__chapter-time">27:48</span><span>从司法分歧走向政治解决：安倍会见代表与第127号修正法</span></button></li>
+      <li><button type="button" data-seek="1855"><span class="podcast-player__chapter-time">30:55</span><span>两个故乡与未完的晚年：汶川募捐、感恩访中与「我是谁」</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-16.m4a">播放音频</a></noscript>
 </div>
@@ -3162,6 +3433,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：不是「三无人员」，为何仍被收容</span></button></li>
+      <li><button type="button" data-seek="139"><span class="podcast-player__chapter-time">02:19</span><span>2003 年 3 月 17 日：孙志刚被带走，三天后死亡</span></button></li>
+      <li><button type="button" data-seek="278"><span class="podcast-player__chapter-time">04:38</span><span>错误收容与救治站里的死亡</span></button></li>
+      <li><button type="button" data-seek="509"><span class="podcast-player__chapter-time">08:29</span><span>尸检结论：不是突发心脏病，而是被殴打致死</span></button></li>
+      <li><button type="button" data-seek="583"><span class="podcast-player__chapter-time">09:43</span><span>《南方都市报》报道引爆全国舆论</span></button></li>
+      <li><button type="button" data-seek="649"><span class="podcast-player__chapter-time">10:49</span><span>收容遣送如何从救济走向管控</span></button></li>
+      <li><button type="button" data-seek="862"><span class="podcast-player__chapter-time">14:22</span><span>法律保留与两份审查建议</span></button></li>
+      <li><button type="button" data-seek="1009"><span class="podcast-player__chapter-time">16:49</span><span>从收容遣送到社会救助</span></button></li>
+      <li><button type="button" data-seek="1219"><span class="podcast-player__chapter-time">20:19</span><span>刑事审判与责任追究</span></button></li>
+      <li><button type="button" data-seek="1427"><span class="podcast-player__chapter-time">23:47</span><span>救助桥、改制亭与一个家庭</span></button></li>
+      <li><button type="button" data-seek="1540"><span class="podcast-player__chapter-time">25:40</span><span>备案审查制度的发展</span></button></li>
+      <li><button type="button" data-seek="1727"><span class="podcast-player__chapter-time">28:47</span><span>结语：法律必须在悲剧发生以前发挥作用</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-15.m4a">播放音频</a></noscript>
 </div>
@@ -3331,6 +3619,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：1349年劳工条例、模糊法律与格兰茨帕斯案的边界</span></button></li>
+      <li><button type="button" data-seek="146"><span class="podcast-player__chapter-time">02:26</span><span>从第14321号行政命令说起：「打击美国街头的流浪」</span></button></li>
+      <li><button type="button" data-seek="327"><span class="podcast-player__chapter-time">05:27</span><span>「驾车游荡」的四个年轻人：1969年杰克逊维尔</span></button></li>
+      <li><button type="button" data-seek="446"><span class="podcast-player__chapter-time">07:26</span><span>史密斯与亨利：八人上诉，最高法院7比0判条例违宪</span></button></li>
+      <li><button type="button" data-seek="544"><span class="podcast-player__chapter-time">09:04</span><span>从黑死病到黑人法典：流浪法从英国的劳工控制讲起</span></button></li>
+      <li><button type="button" data-seek="712"><span class="podcast-player__chapter-time">11:52</span><span>北美流浪法：黑人法典、身份类别与排除异己</span></button></li>
+      <li><button type="button" data-seek="857"><span class="podcast-player__chapter-time">14:17</span><span>模糊法律如何扩大警察权力：十几类「流浪者」</span></button></li>
+      <li><button type="button" data-seek="1135"><span class="podcast-player__chapter-time">18:55</span><span>「散步自由」与街头盘查权：没有创设散步权，特里案仍在</span></button></li>
+      <li><button type="button" data-seek="1304"><span class="podcast-player__chapter-time">21:44</span><span>旧流浪法退出之后：佛罗里达新法、科伦德案与莫拉莱斯案</span></button></li>
+      <li><button type="button" data-seek="1491"><span class="podcast-player__chapter-time">24:51</span><span>身份与行为：裁量没有退出街头，两条宪法主线</span></button></li>
+      <li><button type="button" data-seek="1665"><span class="podcast-player__chapter-time">27:45</span><span>格兰茨帕斯案：处罚露营行为，还是无家可归身份</span></button></li>
+      <li><button type="button" data-seek="1877"><span class="podcast-player__chapter-time">31:17</span><span>从帕帕克里斯托到孙志刚：看上去可疑，能否剥夺人身自由</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-14.m4a">播放音频</a></noscript>
 </div>
@@ -3501,6 +3806,22 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：侵害的是姓名权，还是受教育权</span></button></li>
+      <li><button type="button" data-seek="150"><span class="podcast-player__chapter-time">02:30</span><span>1998 年末：银行里另一个「齐玉苓」</span></button></li>
+      <li><button type="button" data-seek="309"><span class="podcast-player__chapter-time">05:09</span><span>被偷走的八年</span></button></li>
+      <li><button type="button" data-seek="509"><span class="podcast-player__chapter-time">08:29</span><span>从姓名权到受教育权</span></button></li>
+      <li><button type="button" data-seek="705"><span class="podcast-player__chapter-time">11:45</span><span>一句话的司法解释</span></button></li>
+      <li><button type="button" data-seek="907"><span class="podcast-player__chapter-time">15:07</span><span>终审判决与迟来的赔偿</span></button></li>
+      <li><button type="button" data-seek="1059"><span class="podcast-player__chapter-time">17:39</span><span>三种宪法适用观点</span></button></li>
+      <li><button type="button" data-seek="1259"><span class="podcast-player__chapter-time">20:59</span><span>基本权利的横向效力</span></button></li>
+      <li><button type="button" data-seek="1383"><span class="podcast-player__chapter-time">23:03</span><span>七年后，批复被废止</span></button></li>
+      <li><button type="button" data-seek="1516"><span class="podcast-player__chapter-time">25:16</span><span>如果案件发生在今天</span></button></li>
+      <li><button type="button" data-seek="1825"><span class="podcast-player__chapter-time">30:25</span><span>回到齐玉苓这个人</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-13.m4a">播放音频</a></noscript>
 </div>
@@ -3741,6 +4062,22 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：保护国旗的符号尊严，还是保护表达自由</span></button></li>
+      <li><button type="button" data-seek="146"><span class="podcast-player__chapter-time">02:26</span><span>1984 年 8 月 22 日达拉斯：约翰逊当众焚旗被判刑</span></button></li>
+      <li><button type="button" data-seek="286"><span class="podcast-player__chapter-time">04:46</span><span>焚旗是一种「言论」吗</span></button></li>
+      <li><button type="button" data-seek="458"><span class="podcast-player__chapter-time">07:38</span><span>德州法院的两次判断</span></button></li>
+      <li><button type="button" data-seek="508"><span class="podcast-player__chapter-time">08:28</span><span>引用巴内特案：政府不得规定观念上的正统性</span></button></li>
+      <li><button type="button" data-seek="633"><span class="podcast-player__chapter-time">10:33</span><span>最高法院的三步论证</span></button></li>
+      <li><button type="button" data-seek="893"><span class="podcast-player__chapter-time">14:53</span><span>肯尼迪的协同意见：情感上痛恨焚旗，仍选择保护</span></button></li>
+      <li><button type="button" data-seek="946"><span class="podcast-player__chapter-time">15:46</span><span>四位大法官为何反对</span></button></li>
+      <li><button type="button" data-seek="1062"><span class="podcast-player__chapter-time">17:42</span><span>国会立法与修宪的反击</span></button></li>
+      <li><button type="button" data-seek="1292"><span class="podcast-player__chapter-time">21:32</span><span>2025 年行政命令与凯里案</span></button></li>
+      <li><button type="button" data-seek="1459"><span class="podcast-player__chapter-time">24:19</span><span>宪法为何保护令人不适的表达</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-12.m4a">播放音频</a></noscript>
 </div>
@@ -4016,6 +4353,22 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：口供至上、错案掩盖与毕秀姑的失语</span></button></li>
+      <li><button type="button" data-seek="141"><span class="podcast-player__chapter-time">02:21</span><span>1873 年余杭：葛品连之死与「羊吃白菜」流言</span></button></li>
+      <li><button type="button" data-seek="310"><span class="podcast-player__chapter-time">05:10</span><span>一根没有擦洗的银针</span></button></li>
+      <li><button type="button" data-seek="448"><span class="podcast-player__chapter-time">07:28</span><span>口供、刑讯和伪造的证据链</span></button></li>
+      <li><button type="button" data-seek="603"><span class="podcast-player__chapter-time">10:03</span><span>传讯杨乃武：举人特权与不存在的「钱宝生」</span></button></li>
+      <li><button type="button" data-seek="717"><span class="podcast-player__chapter-time">11:57</span><span>五级复审为何层层失守</span></button></li>
+      <li><button type="button" data-seek="838"><span class="podcast-player__chapter-time">13:58</span><span>错案反坐的逆向激励</span></button></li>
+      <li><button type="button" data-seek="935"><span class="podcast-player__chapter-time">15:35</span><span>京控、士绅网络与舆论</span></button></li>
+      <li><button type="button" data-seek="1075"><span class="podcast-player__chapter-time">17:55</span><span>《申报》舆论与翻案背后的政治逻辑</span></button></li>
+      <li><button type="button" data-seek="1189"><span class="podcast-player__chapter-time">19:49</span><span>海会寺开棺验尸</span></button></li>
+      <li><button type="button" data-seek="1329"><span class="podcast-player__chapter-time">22:09</span><span>平反之后的代价</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-11.m4a">播放音频</a></noscript>
 </div>
@@ -4118,6 +4471,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：两小时封闭审讯与一份签名的口供</span></button></li>
+      <li><button type="button" data-seek="150"><span class="podcast-player__chapter-time">02:30</span><span>1976 年酒吧斗殴：米兰达被刺身亡，口袋里是权利卡片</span></button></li>
+      <li><button type="button" data-seek="300"><span class="podcast-player__chapter-time">05:00</span><span>从一份口供到最高法院</span></button></li>
+      <li><button type="button" data-seek="544"><span class="podcast-player__chapter-time">09:04</span><span>米兰达之前：自愿性测试</span></button></li>
+      <li><button type="button" data-seek="733"><span class="podcast-player__chapter-time">12:13</span><span>密室审讯本身是否就是非自愿的</span></button></li>
+      <li><button type="button" data-seek="867"><span class="podcast-player__chapter-time">14:27</span><span>米兰达规则的诞生</span></button></li>
+      <li><button type="button" data-seek="954"><span class="podcast-player__chapter-time">15:54</span><span>米兰达警告的四项核心要义</span></button></li>
+      <li><button type="button" data-seek="1081"><span class="podcast-player__chapter-time">18:01</span><span>国会第 3501 条与迪克森案：宪法性规则的确认</span></button></li>
+      <li><button type="button" data-seek="1167"><span class="podcast-player__chapter-time">19:27</span><span>米兰达规则是否会让罪犯逃脱</span></button></li>
+      <li><button type="button" data-seek="1278"><span class="podcast-player__chapter-time">21:18</span><span>统计数据：控诉损失率与放弃权利的比例</span></button></li>
+      <li><button type="button" data-seek="1333"><span class="podcast-player__chapter-time">22:13</span><span>例外与修正：弹劾、公共安全与毒树之果例外</span></button></li>
+      <li><button type="button" data-seek="1509"><span class="podcast-player__chapter-time">25:09</span><span>尾声：回到凤凰城的酒吧</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-10.m4a">播放音频</a></noscript>
 </div>
@@ -4239,6 +4609,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：画饼、家族本位与民律草案的血脉</span></button></li>
+      <li><button type="button" data-seek="188"><span class="podcast-player__chapter-time">03:08</span><span>以修律换法权：1902 年中英谈判卡在治外法权</span></button></li>
+      <li><button type="button" data-seek="437"><span class="podcast-player__chapter-time">07:17</span><span>庚子事变后，清廷决定变法修律</span></button></li>
+      <li><button type="button" data-seek="518"><span class="podcast-player__chapter-time">08:38</span><span>沈家本：旧不俱废，新亦当参</span></button></li>
+      <li><button type="button" data-seek="659"><span class="podcast-player__chapter-time">10:59</span><span>从商法到新刑律：十年推倒两千年法制</span></button></li>
+      <li><button type="button" data-seek="871"><span class="podcast-player__chapter-time">14:31</span><span>编纂《大清新刑律》：罪刑法定与取消八议</span></button></li>
+      <li><button type="button" data-seek="1009"><span class="podcast-player__chapter-time">16:49</span><span>民律草案与礼法之争：《大清民律草案》的割裂</span></button></li>
+      <li><button type="button" data-seek="1094"><span class="podcast-player__chapter-time">18:14</span><span>礼法之争的四个具体争议</span></button></li>
+      <li><button type="button" data-seek="1374"><span class="podcast-player__chapter-time">22:54</span><span>从法律条文到司法体制：部院之争与省部之争</span></button></li>
+      <li><button type="button" data-seek="1611"><span class="podcast-player__chapter-time">26:51</span><span>一场失败改革的三重遗产</span></button></li>
+      <li><button type="button" data-seek="1722"><span class="podcast-player__chapter-time">28:42</span><span>第二个遗产：法律移植的脱域问题</span></button></li>
+      <li><button type="button" data-seek="1816"><span class="podcast-player__chapter-time">30:16</span><span>第三个遗产：全新的法律观念</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-09.m4a">播放音频</a></noscript>
 </div>
@@ -4351,6 +4738,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：判胜诉被无视、判败诉向杰斐逊低头</span></button></li>
+      <li><button type="button" data-seek="147"><span class="podcast-player__chapter-time">02:27</span><span>最高法院解释宪法的权力从哪来：马伯里诉麦迪逊案</span></button></li>
+      <li><button type="button" data-seek="199"><span class="podcast-player__chapter-time">03:19</span><span>1800 年大选与「午夜法官」</span></button></li>
+      <li><button type="button" data-seek="491"><span class="podcast-player__chapter-time">08:11</span><span>杰斐逊扣下 17 份任命书，马伯里的任命被作废</span></button></li>
+      <li><button type="button" data-seek="606"><span class="podcast-player__chapter-time">10:06</span><span>一场冲着三权分立而来的诉讼</span></button></li>
+      <li><button type="button" data-seek="748"><span class="podcast-player__chapter-time">12:28</span><span>马歇尔的三个问题：有权利、给救济</span></button></li>
+      <li><button type="button" data-seek="951"><span class="podcast-player__chapter-time">15:51</span><span>第三个问题：1789 年《司法条例》第 13 条违宪</span></button></li>
+      <li><button type="button" data-seek="1095"><span class="podcast-player__chapter-time">18:15</span><span>用放弃打败对手：马伯里败诉，法院夺得违宪审查权</span></button></li>
+      <li><button type="button" data-seek="1203"><span class="podcast-player__chapter-time">20:03</span><span>从横向到纵向：司法审查权的扩张</span></button></li>
+      <li><button type="button" data-seek="1366"><span class="podcast-player__chapter-time">22:46</span><span>反多数难题：司法审查的正当性之争</span></button></li>
+      <li><button type="button" data-seek="1534"><span class="podcast-player__chapter-time">25:34</span><span>支持者的回应：代表性补强与消极美德</span></button></li>
+      <li><button type="button" data-seek="1646"><span class="podcast-player__chapter-time">27:26</span><span>尾声：输了官司的马伯里</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-08.m4a">播放音频</a></noscript>
 </div>
@@ -4475,6 +4879,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：佛堂三枪、七年改判与特赦的政治算盘</span></button></li>
+      <li><button type="button" data-seek="148"><span class="podcast-player__chapter-time">02:28</span><span>从徐元庆案到施剑翘案：为孝杀人，法律怎么办</span></button></li>
+      <li><button type="button" data-seek="189"><span class="podcast-player__chapter-time">03:09</span><span>佛堂里的三枪</span></button></li>
+      <li><button type="button" data-seek="306"><span class="podcast-player__chapter-time">05:06</span><span>十年复仇路：养父施从滨被孙传芳虐杀</span></button></li>
+      <li><button type="button" data-seek="414"><span class="podcast-player__chapter-time">06:54</span><span>从人靠不住，只能靠自己：托付落空，改名施剑翘</span></button></li>
+      <li><button type="button" data-seek="533"><span class="podcast-player__chapter-time">08:53</span><span>一步一步接近目标：追踪孙传芳与印制《告国人书》</span></button></li>
+      <li><button type="button" data-seek="641"><span class="podcast-player__chapter-time">10:41</span><span>礼与法：一个比唐代更难的问题</span></button></li>
+      <li><button type="button" data-seek="760"><span class="podcast-player__chapter-time">12:40</span><span>三条法律，一个争议焦点</span></button></li>
+      <li><button type="button" data-seek="839"><span class="podcast-player__chapter-time">13:59</span><span>三级三审：一审认自首、二审以孝心酌减</span></button></li>
+      <li><button type="button" data-seek="1012"><span class="podcast-player__chapter-time">16:52</span><span>舆论、政治与一枚棋子：郑继成先例与特赦请愿</span></button></li>
+      <li><button type="button" data-seek="1206"><span class="podcast-player__chapter-time">20:06</span><span>特赦令背后：孝思赦免与政治大棋</span></button></li>
+      <li><button type="button" data-seek="1324"><span class="podcast-player__chapter-time">22:04</span><span>后来与尾声：出狱之后，礼法之争未了</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-07.m4a">播放音频</a></noscript>
 </div>
@@ -4629,6 +5050,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：二等公民阶层、政治效忠与卡瓦诺的路线图</span></button></li>
+      <li><button type="button" data-seek="141"><span class="podcast-player__chapter-time">02:21</span><span>接续第三期：6 月 30 日最高法院推翻第 14160 号行政令</span></button></li>
+      <li><button type="button" data-seek="198"><span class="podcast-player__chapter-time">03:18</span><span>一纸推翻百年宪法原则的行政令</span></button></li>
+      <li><button type="button" data-seek="316"><span class="podcast-player__chapter-time">05:16</span><span>CASA 案：全国性禁令这把「利器」被折断</span></button></li>
+      <li><button type="button" data-seek="460"><span class="podcast-player__chapter-time">07:40</span><span>集体诉讼：绝地反击</span></button></li>
+      <li><button type="button" data-seek="539"><span class="podcast-player__chapter-time">08:59</span><span>判决前移审与那场历史性的口头辩论</span></button></li>
+      <li><button type="button" data-seek="650"><span class="podcast-player__chapter-time">10:50</span><span>6:3 的胜利，5:4 的隐忧：罗伯茨多数意见的 3 根历史支柱</span></button></li>
+      <li><button type="button" data-seek="883"><span class="podcast-player__chapter-time">14:43</span><span>杰克逊协同意见：反阶级、反从属的重启</span></button></li>
+      <li><button type="button" data-seek="983"><span class="podcast-player__chapter-time">16:23</span><span>卡瓦诺埋下的那颗定时炸弹</span></button></li>
+      <li><button type="button" data-seek="1139"><span class="podcast-player__chapter-time">18:59</span><span>公允地听一听保守派的 3 份异议</span></button></li>
+      <li><button type="button" data-seek="1374"><span class="podcast-player__chapter-time">22:54</span><span>这不是终点，而是中场休息</span></button></li>
+      <li><button type="button" data-seek="1533"><span class="podcast-player__chapter-time">25:33</span><span>两条交错的线索</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-06.m4a">播放音频</a></noscript>
 </div>
@@ -5082,6 +5520,17 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="234"><span class="podcast-player__chapter-time">03:54</span><span>缅怀刑法泰斗：高铭暄的法治人生</span></button></li>
+      <li><button type="button" data-seek="373"><span class="podcast-player__chapter-time">06:13</span><span>新中国刑法的艰难孕育过程</span></button></li>
+      <li><button type="button" data-seek="620"><span class="podcast-player__chapter-time">10:20</span><span>“四要件”理论的基本内容</span></button></li>
+      <li><button type="button" data-seek="790"><span class="podcast-player__chapter-time">13:10</span><span>“三阶层”理论的严密逻辑</span></button></li>
+      <li><button type="button" data-seek="958"><span class="podcast-player__chapter-time">15:58</span><span>“四要件”与“三阶层”的核心区别</span></button></li>
+      <li><button type="button" data-seek="1408"><span class="podcast-player__chapter-time">23:28</span><span>传承与未来：中国刑法学的下一站</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-05.m4a">播放音频</a></noscript>
 </div>
@@ -5186,6 +5635,18 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="181"><span class="podcast-player__chapter-time">03:01</span><span>战败后的日本社会撕裂：三种截然不同的历史叙事。</span></button></li>
+      <li><button type="button" data-seek="368"><span class="podcast-player__chapter-time">06:08</span><span>家永三郎与他的《新日本史》。</span></button></li>
+      <li><button type="button" data-seek="461"><span class="podcast-player__chapter-time">07:41</span><span>背后的机制：文部省如何通过“措辞调整”修饰战争记忆？</span></button></li>
+      <li><button type="button" data-seek="572"><span class="podcast-player__chapter-time">09:32</span><span>第一次与第二次诉讼：从“教科书检定争议”到行政力量的回应。</span></button></li>
+      <li><button type="button" data-seek="978"><span class="podcast-player__chapter-time">16:18</span><span>震撼日本社会的判决：杉本判决为何成为具有里程碑意义的胜利？</span></button></li>
+      <li><button type="button" data-seek="1292"><span class="podcast-player__chapter-time">21:32</span><span>第三次诉讼与最高法院终审：关于“南京大屠杀”与"731 部队”的拉锯战。</span></button></li>
+      <li><button type="button" data-seek="1588"><span class="podcast-player__chapter-time">26:28</span><span>尾声：家永三郎的遗产。面对历史，个人能坚守的底线是什么？</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-04.m4a">播放音频</a></noscript>
 </div>
@@ -5475,6 +5936,23 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：程序策略、索托马约尔的异议与第十四修正案</span></button></li>
+      <li><button type="button" data-seek="109"><span class="podcast-player__chapter-time">01:49</span><span>最高法院的程序裁定与出生公民权挑战</span></button></li>
+      <li><button type="button" data-seek="227"><span class="podcast-player__chapter-time">03:47</span><span>特朗普政府的程序策略：只打全国性禁令，不打政策本身</span></button></li>
+      <li><button type="button" data-seek="345"><span class="podcast-player__chapter-time">05:45</span><span>裁定后果：22 州受保护，28 州宽限期后废止出生公民权</span></button></li>
+      <li><button type="button" data-seek="466"><span class="podcast-player__chapter-time">07:46</span><span>第十四修正案与出生公民权</span></button></li>
+      <li><button type="button" data-seek="563"><span class="podcast-player__chapter-time">09:23</span><span>公民权条款：「在美国出生并受其管辖者」</span></button></li>
+      <li><button type="button" data-seek="700"><span class="podcast-player__chapter-time">11:40</span><span>第十四修正案的影响与 20 世纪的反复讨论</span></button></li>
+      <li><button type="button" data-seek="811"><span class="podcast-player__chapter-time">13:31</span><span>黄金德案确立的原则</span></button></li>
+      <li><button type="button" data-seek="920"><span class="podcast-player__chapter-time">15:20</span><span>1898 年裁定：黄金德自出生起即为美国公民</span></button></li>
+      <li><button type="button" data-seek="1019"><span class="podcast-player__chapter-time">16:59</span><span>其他判例：原住民与非法移民子女的边界</span></button></li>
+      <li><button type="button" data-seek="1119"><span class="podcast-player__chapter-time">18:39</span><span>属地主义与属人主义</span></button></li>
+      <li><button type="button" data-seek="1311"><span class="podcast-player__chapter-time">21:51</span><span>全国性禁令之后的宪政影响</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-03.m4a">播放音频</a></noscript>
 </div>
@@ -5566,6 +6044,21 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="108"><span class="podcast-player__chapter-time">01:48</span><span>一桩唐代“复仇杀官”案件</span></button></li>
+      <li><button type="button" data-seek="234"><span class="podcast-player__chapter-time">03:54</span><span>理性而周密的《唐律》</span></button></li>
+      <li><button type="button" data-seek="288"><span class="podcast-player__chapter-time">04:48</span><span>唐代基层司法体制：刑讯与审问</span></button></li>
+      <li><button type="button" data-seek="371"><span class="podcast-player__chapter-time">06:11</span><span>申诉渠道与登闻鼓：百姓如何合法鸣冤</span></button></li>
+      <li><button type="button" data-seek="433"><span class="podcast-player__chapter-time">07:13</span><span>唐代中央司法机构：大理寺、刑部、御史台的分工</span></button></li>
+      <li><button type="button" data-seek="564"><span class="podcast-player__chapter-time">09:24</span><span>案件升级：武则天的宽容与陈子昂的反对</span></button></li>
+      <li><button type="button" data-seek="644"><span class="podcast-player__chapter-time">10:44</span><span>“先杀后奖”：法律与道德的尴尬共处</span></button></li>
+      <li><button type="button" data-seek="746"><span class="podcast-player__chapter-time">12:26</span><span>柳宗元的反驳：复仇的正当性与法律权威之争</span></button></li>
+      <li><button type="button" data-seek="972"><span class="podcast-player__chapter-time">16:12</span><span>法治的本质：冷酷规则 vs. 民间正义</span></button></li>
+      <li><button type="button" data-seek="1205"><span class="podcast-player__chapter-time">20:05</span><span>世纪论争：自然法 vs. 实证法</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-02.m4a">播放音频</a></noscript>
 </div>
@@ -5650,6 +6143,22 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
+  <nav class="podcast-player__chapters" aria-label="本期时间轴">
+    <div class="podcast-player__chapters-title">本期时间轴</div>
+    <ol>
+      <li><button type="button" data-seek="78"><span class="podcast-player__chapter-time">01:18</span><span>开场引子：武汉方舱医院与福山走红</span></button></li>
+      <li><button type="button" data-seek="135"><span class="podcast-player__chapter-time">02:15</span><span>福山的政治三要素理论简介</span></button></li>
+      <li><button type="button" data-seek="263"><span class="podcast-player__chapter-time">04:23</span><span>为什么中国最早建立现代国家</span></button></li>
+      <li><button type="button" data-seek="295"><span class="podcast-player__chapter-time">04:55</span><span>春秋战国的集权逻辑</span></button></li>
+      <li><button type="button" data-seek="414"><span class="podcast-player__chapter-time">06:54</span><span>欧洲为何“晚熟”？宗教与贵族的限制</span></button></li>
+      <li><button type="button" data-seek="448"><span class="podcast-player__chapter-time">07:28</span><span>法治与法律的区别</span></button></li>
+      <li><button type="button" data-seek="475"><span class="podcast-player__chapter-time">07:55</span><span>中国第一部成文法典《法经》</span></button></li>
+      <li><button type="button" data-seek="515"><span class="podcast-player__chapter-time">08:35</span><span>秦朝的五种法律形式</span></button></li>
+      <li><button type="button" data-seek="580"><span class="podcast-player__chapter-time">09:40</span><span>罗马法的中断与查士丁尼法典的遗产</span></button></li>
+      <li><button type="button" data-seek="640"><span class="podcast-player__chapter-time">10:40</span><span>博洛尼亚大学与法学院的崛起</span></button></li>
+      <li><button type="button" data-seek="720"><span class="podcast-player__chapter-time">12:00</span><span>律师阶层的独立与司法共同体的形成</span></button></li>
+    </ol>
+  </nav>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-01.m4a">播放音频</a></noscript>
 </div>
