@@ -12,8 +12,12 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
-  <nav class="podcast-player__chapters" aria-label="本期时间轴">
-    <div class="podcast-player__chapters-title">本期时间轴</div>
+  <details class="podcast-player__chapters">
+    <summary>
+      <span class="podcast-player__chapters-title">本期时间轴</span>
+      <span class="podcast-player__chapters-count">12 个时间点</span>
+      <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
+    </summary>
     <ol>
       <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：星通、管辖与 RICO 共谋三条线索</span></button></li>
       <li><button type="button" data-seek="149"><span class="podcast-player__chapter-time">02:29</span><span>孟晚舟被捕与回国，华为公司走上审判席</span></button></li>
@@ -28,7 +32,7 @@
       <li><button type="button" data-seek="1197"><span class="podcast-player__chapter-time">19:57</span><span>第四份替代起诉书与开案陈词：控辩两套叙事</span></button></li>
       <li><button type="button" data-seek="1253"><span class="podcast-player__chapter-time">20:53</span><span>关键证据与进行中的裁决：孟晚舟《事实陈述》可用</span></button></li>
     </ol>
-  </nav>
+  </details>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-20.m4a">播放音频</a></noscript>
 </div>
@@ -284,8 +288,12 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
-  <nav class="podcast-player__chapters" aria-label="本期时间轴">
-    <div class="podcast-player__chapters-title">本期时间轴</div>
+  <details class="podcast-player__chapters">
+    <summary>
+      <span class="podcast-player__chapters-title">本期时间轴</span>
+      <span class="podcast-player__chapters-count">12 个时间点</span>
+      <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
+    </summary>
     <ol>
       <li><button type="button" data-seek="0"><span class="podcast-player__chapter-time">00:00</span><span>开场预告：二等公民阶层、政治效忠与卡瓦诺的路线图</span></button></li>
       <li><button type="button" data-seek="141"><span class="podcast-player__chapter-time">02:21</span><span>接续第三期：6 月 30 日最高法院推翻第 14160 号行政令</span></button></li>
@@ -300,7 +308,7 @@
       <li><button type="button" data-seek="1374"><span class="podcast-player__chapter-time">22:54</span><span>这不是终点，而是中场休息</span></button></li>
       <li><button type="button" data-seek="1533"><span class="podcast-player__chapter-time">25:33</span><span>两条交错的线索</span></button></li>
     </ol>
-  </nav>
+  </details>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-06.m4a">播放音频</a></noscript>
 </div>
@@ -430,8 +438,12 @@
       type="audio/mp4">
     您的浏览器不支持音频播放。
   </audio>
-  <nav class="podcast-player__chapters" aria-label="本期时间轴">
-    <div class="podcast-player__chapters-title">本期时间轴</div>
+  <details class="podcast-player__chapters">
+    <summary>
+      <span class="podcast-player__chapters-title">本期时间轴</span>
+      <span class="podcast-player__chapters-count">6 个时间点</span>
+      <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
+    </summary>
     <ol>
       <li><button type="button" data-seek="234"><span class="podcast-player__chapter-time">03:54</span><span>缅怀刑法泰斗：高铭暄的法治人生</span></button></li>
       <li><button type="button" data-seek="373"><span class="podcast-player__chapter-time">06:13</span><span>新中国刑法的艰难孕育过程</span></button></li>
@@ -440,7 +452,7 @@
       <li><button type="button" data-seek="958"><span class="podcast-player__chapter-time">15:58</span><span>“四要件”与“三阶层”的核心区别</span></button></li>
       <li><button type="button" data-seek="1408"><span class="podcast-player__chapter-time">23:28</span><span>传承与未来：中国刑法学的下一站</span></button></li>
     </ol>
-  </nav>
+  </details>
   <p class="podcast-player__status" role="status" data-error="暂时无法播放，请重试。" hidden></p>
   <noscript><a href="https://api.masonhu.org/reasoned-talk-05.m4a">播放音频</a></noscript>
 </div>
