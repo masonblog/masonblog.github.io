@@ -15,7 +15,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -220,7 +219,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -416,7 +414,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">11 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -598,7 +595,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -770,7 +766,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -963,7 +958,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -1174,7 +1168,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -1331,7 +1324,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -1510,7 +1502,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -1789,7 +1780,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -2061,7 +2051,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -2307,7 +2296,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -2547,7 +2535,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -2855,7 +2842,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -3074,7 +3060,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -3282,7 +3267,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -3414,7 +3398,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -3605,7 +3588,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">11 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -3865,7 +3847,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">11 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -4160,7 +4141,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">11 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -4282,7 +4262,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -4424,7 +4403,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -4557,7 +4535,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -4702,7 +4679,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -4877,7 +4853,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">7 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -4976,7 +4951,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">12 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -5088,7 +5062,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">10 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
@@ -5191,7 +5164,6 @@
   <details class="podcast-player__chapters">
     <summary>
       <span class="podcast-player__chapters-title">本期时间轴</span>
-      <span class="podcast-player__chapters-count">11 个时间点</span>
       <span class="podcast-player__chapters-chevron" aria-hidden="true"></span>
     </summary>
     <ol>
